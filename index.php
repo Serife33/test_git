@@ -1,1 +1,6 @@
-"Salut toto" 
+<?php 
+
+echo "hello World"
+
+?>
+
